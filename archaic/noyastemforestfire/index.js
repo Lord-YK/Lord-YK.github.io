@@ -88,8 +88,10 @@ async function flowertick() {
                 surroundings=checkgrid(x,y,2);
                 let probabilityofburning = 0.0005;
                 surroundings.forEach(element => {
-                    if (element === "T" || element === "B") {
-                        probabilityofburning *= 1.15;
+                    if (element === "T") {
+                        probabilityofburning *= 1.1;
+                    } else if (element === "B") {
+                        probabilityofburning *= 1.5;
                     }
                     
                 });
